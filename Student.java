@@ -25,7 +25,11 @@ public String grade() {
 
     double avg = average();
 
+<<<<<<< HEAD
     if (avg >= 95) {
+=======
+    if (avg >= 85) {
+>>>>>>> feature-grading
         return "A";
     }
     else if (avg >= 80) {
